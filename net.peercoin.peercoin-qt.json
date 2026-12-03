@@ -29,16 +29,16 @@
           "only-arches": [
             "x86_64"
           ],
-          "url": "https://github.com/peercoin/peercoin/releases/download/v0.15.2ppc/peercoin-f56b8a1e2b14-x86_64-linux-gnu.tar.gz",
-          "sha256": "259692b2c44bc4ebfba144ea5e88aa08ee3e04b07c39795e39ffc6e31f5a9a26"
+          "url": "https://github.com/peercoin/peercoin/releases/download/v0.15.3ppc/peercoin-5de7471cba3e-x86_64-linux-gnu.tar.gz",
+          "sha256": "a4c8f08b1cbaf8bb6ae1bd40b69e2462dfb734542d487317050f45c778b261de"
         },
         {
           "type": "archive",
           "only-arches": [
             "aarch64"
           ],
-          "url": "https://github.com/peercoin/peercoin/releases/download/v0.15.2ppc/peercoin-f56b8a1e2b14-aarch64-linux-gnu.tar.gz",
-          "sha256": "d1796f3ae1cd763ae5bab67fd470339106fe48e35835525e9f377eaec24eb420"
+          "url": "https://github.com/peercoin/peercoin/releases/download/v0.15.3ppc/peercoin-5de7471cba3e-aarch64-linux-gnu.tar.gz",
+          "sha256": "24c582db15d5dba7c2b491242af8e6d2dfbde91793722c30829a142fb35456fd"
         }
       ]
     },
