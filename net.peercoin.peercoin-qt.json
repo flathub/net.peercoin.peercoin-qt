@@ -5,15 +5,10 @@
   "runtime-version": "26.08",
   "command": "peercoin-qt",
   "finish-args": [
-    /* Wayland and Xorg support */
     "--socket=x11",
-    /* Sound */
     "--socket=pulseaudio",
-    /* OpenGL access. */
     "--device=dri",
-    /* IPC access. */
     "--share=ipc",
-    /* Network acess. */
     "--share=network"
   ],
   "modules": [
